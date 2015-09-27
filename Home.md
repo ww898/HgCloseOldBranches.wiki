@@ -1,1 +1,1 @@
-Welcome to the HgCloseOldBranches wiki!
+The =powershell= script closes old branches without updating files.
