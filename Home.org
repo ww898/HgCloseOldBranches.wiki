@@ -1,1 +1,2 @@
-The script closes old branches without updating files. =powershell= at least version =3= is required.
+The script closes old branches without updating files.
+*P.S.* =powershell= at least version =3= is required.
