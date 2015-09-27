@@ -1,6 +1,6 @@
 | *Option* | *Description* |
 | =-p= | Perform changes in repository |
-| =-i:<branch>[,<branch>[...]]= | Ignore following branches in repository |
-| =-g:<days>= | Ignore fresh branches |
+| =-i:<branch>[,<branch>[...]]= | Ignore following branches in repository, optional |
+| =-g:<days>= | Ignore fresh branches, optional, default valid is =60= days |
 
 File =.close_old_branches_ignore= contains the newline separated list of branches to ignore. It should be in the same directory where powershell script is.
