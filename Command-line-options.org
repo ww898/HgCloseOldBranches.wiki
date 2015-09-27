@@ -1,6 +1,7 @@
+Usage: =HgCloseOldBranches.ps1 [-p] [-g:<days>] [-i:<branch>[,<branch>[...]]]=
 | *Option* | *Description* |
 | =-p= | Perform changes in repository otherwise simulation will be made  |
-| =-i:<branch>[,<branch>[...]]= | Ignore following branches in repository, optional |
 | =-g:<days>= | Ignore fresh branches, optional, default valid is =60= days |
+| =-i:<branch>[,<branch>[...]]= | Ignore following branches in repository, optional |
 
 File =.close_old_branches_ignore= contains the newline-separated list of branches to ignore. It should be in the same directory where powershell script is.
